@@ -1,0 +1,79 @@
+
+syntax = "proto2";
+
+message Command {
+	optional uint32 command = 1; // Google begs you not to use "required": https://protobuf.dev/programming-guides/proto2/#specifying-rules
+	optional bytes payload = 2;
+}
+
+message Response {
+	optional uint32 response = 1;
+	optional bytes message = 2;
+}
+
+message CommandDeviceInit {
+	optional int32 device_id = 1;
+	optional int32 num_devices = 2;
+}
+
+message CommandIsDataExchangeable {
+	optional int32 source_device_id = 1;
+	optional int32 dest_device_id = 2;
+}
+
+message Size {
+	optional uint64 size = 1;
+}
+
+message Allocation {
+	optional uint64 size = 1;
+	optional uint64 ptr = 2;
+	optional uint32 kind = 3;
+}
+
+message BinaryEntry {
+	optional uint64 addr = 1;
+	optional string name = 2;
+	optional uint64 size = 3;
+	optional int32 flags = 4;
+	optional int32 data = 6;
+}
+
+message BinaryImpl {
+	optional bytes image = 1;
+	repeated BinaryEntry entries = 2;
+}
+
+message DataWithAddress {
+	optional uint64 address = 1;
+	optional bytes data = 2;
+	optional uint64 size = 3;
+}
+
+message CallData {
+	optional uint64 num_args = 1;
+	optional uint64 start_address = 2;
+	repeated uint64 arg_ptrs = 3;
+}
+
+
+
+message InfoEntry {
+	optional string key = 1;
+	optional string value = 2;
+	optional string units = 3;
+}
+message InfoData {
+	repeated InfoEntry entries = 1;
+}
+
+
+
+message GVResp {
+	optional uint64 slot_size = 1;
+	optional uint64 warp_size = 2;
+	optional uint64 max_teams = 3;
+	optional uint64 simple_buffer_size = 4;
+	optional uint64 max_wg_size = 5;
+	optional uint64 default_wg_size = 6;
+}

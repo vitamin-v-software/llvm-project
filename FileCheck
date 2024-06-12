@@ -1,0 +1,1000 @@
+  522  ninja install
+  523  touch test.c
+  524  vim test.c 
+  525  cat test.c
+  526  history
+  527  ../llvm-install/bin/clang -fopenmp -o test.exe test.c 
+  528  ldd ./test.exe
+  529  export LD_LIBRARY_PATH=${LLVM_INSTALL_DIR}/lib:$LD_LIBRARY_PATH
+  530  ldd ./test.exe
+  531  ./test.exe
+  532  history 
+  533  cd ..
+  534  ls
+  535  ssh config --help
+  536  history | less
+  537  ls
+  538  cd LLVM/
+  539  ls
+  540  cd llvm-build/
+  541  ll
+  542  history 
+  543  exit
+  544  ls
+  545  cd LLVM/
+  546  ls
+  547  cd openmp-build/
+  548  ls
+  549  ll -lqrt
+  550  ll -lqr
+  551  ll -lqt
+  552  ll -qrt
+  553  clear
+  554  restartd
+  555  exit
+  556  ssh-keygen -t rsa -b 4096
+  557  ssh-copy-id mramon@uruloki.bsc.es
+  558  cd .ssh/
+  559  ls
+  560  cat ~/.ssh/id_ed25519.pub | ssh mramon@uruloki.bsc.es 'cat >> .ssh/authorized_keys'
+  561  ll
+  562  cat authorized_keys 
+  563  ls
+  564  cat id_ed25519
+  565  ls
+  566  scp id_ed25519 /home/mramon/.ssh/
+  567  scp id_ed25519 /home/mramon/.ssh
+  568  ls
+  569  realpath id_ed25519
+  570  scp mramon@uruloki.bsc.es:/home/mramon/.ssh/id_ed25519 /home/mramon/.ssh
+  571  ls
+  572  file
+  573  ls
+  574  scp id_ed25519 /home/mramon/.ssh/
+  575  ls
+  576  rm id_ed25519
+  577  rm id_ed25519.pub 
+  578  rm authorized_keys 
+  579  ls
+  580  cd ..
+  581  l
+  582  ls
+  583  ll
+  584  cd .ssh/
+  585  ls
+  586  exit
+  587  ll
+  588  lqrt
+  589  ll -s
+  590  ls
+  591  git status
+  592  git status --oneline
+  593  git log --oneline
+  594  git log
+  595  git status
+  596  git checkout meep-target-spread
+  597  git fetch
+  598  git branch -a
+  599  git checkout -b meep-target-spread origin/meep-target-spread
+  600  git branch 
+  601  git fetch
+  602  git branch -a
+  603  git remote -v
+  604  cd ..
+  605  cd llvm-epi/
+  606  cd ..
+  607  git clone git@repo.hca.bsc.es:EPI/System-Software/llvm-mono.git llvm-src
+  608  ssh git@repo.hca.bsc.es
+  609  ls ~/.ssh/
+  610  ssh-keygen --help
+  611  ssh-keygen -t ed25519
+  612  cat ~/.ssh/id_ed25519.pub 
+  613  ssh git@repo.hca.bsc.es
+  614  git clone git@repo.hca.bsc.es:EPI/System-Software/llvm-mono.git llvm-src
+  615  git status
+  616  cd llvm-src/
+  617  ll
+  618  clear
+  619  git checkout meep-target-spread
+  620  git log
+  621  git branch -a
+  622  git checkout EPI
+  623  git branch -a
+  624  git checkout -b EPI-target-spread EPI
+  625  git log
+  626  git branch -a
+  627  git diff -U10 8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread
+  628  git log -1 [meep-target-spread]
+  629  git log -1 meep-target-spread
+  630  git log  meep-target-spread
+  631  git show 8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64
+  632  git branch -a
+  633  clear
+  634  git checkout meep-target-spread
+  635  git log -1
+  636  git show 8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64
+  637  git branch 
+  638  git diff -U10 8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread
+  639  git diff -U10 --stats  8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread
+  640  git diff -U10 --stat  8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread
+  641  git diff -U10 --stat  8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread clang/include/
+  642  git diff -U10 --stat  8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread clang/include/AST
+  643  git diff -U10 --stat  8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread clang/include/AST/
+  644  git diff -U10 --stat  8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread clang/include/clang/AST/
+  645  git diff -U10  8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread clang/include/clang/AST/ > clang_include_clang_AST
+  646  ll
+  647  git diff -U10  8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread clang/include/clang/AST/ 
+  648  cd ..
+  649  ls
+  650  cd llvm-build/
+  651  ls
+  652  cat test.c
+  653  ls
+  654  which clang
+  655  export PATH=/apps/clang/16.0.6/bin:$PATH
+  656  which clang
+  657  ../llvm-src/setup-cmake-llvm-clang.sh debug
+  658  ninja
+  659  cd ..
+  660  cd llvm-src/
+  661  git branch
+  662  git checkout EPI-target-spread
+  663  cd ..
+  664  cd llvm-build/
+  665  git log
+  666  cd ..
+  667  cd llvm-src/
+  668  git log
+  669  ls
+  670  cd ..
+  671  cd llvm-build/
+  672  ../llvm-src/setup-cmake-llvm-clang.sh debug
+  673  fg
+  674  ninja
+  675  ninja bin/clang
+  676  clear
+  677  ninja bin/clang
+  678  clear
+  679  ninja bin/clang
+  680  clear
+  681  ninja bin/clang
+  682  clear
+  683  ninja bin/clang
+  684  clear
+  685  ninja bin/clang
+  686  clear
+  687  ninja bin/clang
+  688  clear
+  689  ninja bin/clang
+  690  ll
+  691  clear
+  692  git status
+  693  ll
+  694  git clone https://repo.hca.bsc.es/gitlab/rferrer/llvm-epi.git
+  695  dirm llvm-epi/
+  696  git clone https://repo.hca.bsc.es/gitlab/rferrer/llvm-epi.git
+  697  ll
+  698  rm llvm-epi/
+  699  ll
+  700  git clone https://repo.hca.bsc.es/gitlab/rferrer/llvm-epi.git
+  701  cd llvm-epi
+  702  git checkout -b EPI-target-spread EPI
+  703  ll
+  704  cd ..
+  705  cd llvm-src/
+  706  git diff -U10 8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread
+  707  git diff --stat -U10 8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread
+  708  git diff --stat -U10 8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread 
+  709  git diff --stat -U10 8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread clang/include/clang
+  710  git diff --stat -U10 8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread 
+  711  git diff --stat -U10 8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread > ../meep-target-spread.diff
+  712  clear
+  713  ninja bin/clang
+  714  ninja -j1
+  715  ls
+  716  cd clang/
+  717  git grep OpenMPScheduleClauseKind
+  718  clear
+  719  ninja bin/clang
+  720  cd ..
+  721  ninja bin/clang
+  722  cd ../llvm-build/
+  723  ninja bin/clang
+  724  clear
+  725  ninja -j1
+  726  vim CMakeCache.txt 
+  727  ninja clean
+  728  ninja
+  729  ninja 'k0
+  730  ninja -k0
+  731  cd ..
+  732  cd llvm-src/
+  733  ln -s ../llvm-build/compile_commands.json 
+  734  ls -l 
+  735  ninja -j1
+  736  cd ../llvm-build/
+  737  ninja -j1
+  738  clear
+  739  ninja -j1
+  740  clear
+  741  ninja -j1
+  742  clear
+  743  ninja -j1
+  744  clear
+  745  ninja -j1CLE
+  746  clear
+  747  ninja -j1
+  748  clear
+  749  ninja -j1
+  750  CLEAR
+  751  clear
+  752  ninja -j1
+  753  clear
+  754  ninja -j1
+  755  clear
+  756  ninja -j1
+  757  clear
+  758  ninja -j1
+  759  git diff 
+  760  ls
+  761  cd LLVM/
+  762  ls
+  763  nano meep-target-spread.diff 
+  764  vim meep-target-spread.diff
+  765  pwd
+  766  git diff
+  767  git diff -U200
+  768  git diff -U200 > git_diff_200_13/12.txt
+  769  touch git_diff_200_13/12.diff
+  770  ls
+  771  git diff -U200 > git_diff_200_13_12.diff
+  772  ls
+  773  git grep TraverseOMPTargetSpreadTeamsDistributeDirective
+  774  git grep TraverseOMPTargetTeamsDistributeDirective
+  775  clear
+  776  git grep TraverseOMPTargetTeamsDistributeParallelForDirective
+  777  git grep "TraverseOMPTargetTeamsDistributeParallelForDirective"
+  778  git grep -n "TraverseOMPTargetTeamsDistributeParallelForDirective"
+  779  git grep "TraverseOMPTargetSpreadTeamsDistributeParallelForDirective"
+  780  git grep "emittargetspreadcall"
+  781  git grep "OMPD_target_data_spread"
+  782  git grep -n "OMPD_target_data_spread"
+  783  git grep "TraverseOMPTargetTeamsDistributeParallelFor"
+  784  git grep "TraverseOMPTargetTeamsDistributeParallel"
+  785  git grep "TraverseOMPTargetTeamsDistribute"
+  786  git grep "TraverseOMPTarget"
+  787  git grep "TraverseOMPTargetTeamsDistributeParallelForDirective"
+  788  git grep "OMPTargetTeamsDistributeParallelForDirective"
+  789  git grep -n "clang::Parser::ParseOpenMPIntegerList"
+  790  git grep -n "ParseOpenMPIntegerList"
+  791  git grep -n "TransformOMPTargetEnterDataDirective"
+  792  git grep -n "OMPC_SPREAD_SCHEDULE_static"
+  793  git grep -n "OMPC_SPREAD_SCHEDULE_dynamic"
+  794  cd ../llvm-build/
+  795  clear
+  796  ninja -j1
+  797  clear
+  798  ninja -j1
+  799  clear
+  800  ninja -j1
+  801  clear
+  802  ninja -j1
+  803  clear
+  804  ninja -j1
+  805  clear
+  806  ninja --j1
+  807  clear
+  808  ninja --j1
+  809  clear
+  810  ninja -j1
+  811  clear
+  812  ninja -j1
+  813  clear
+  814  ninja -j1
+  815  clear
+  816  ninja -j1
+  817  clear
+  818  ninja -j1
+  819  clear
+  820  ninja -j1
+  821  clear
+  822  ninja -j1
+  823  clear
+  824  ninja -j1
+  825  clear
+  826  ninja -j1
+  827  clear
+  828  ninja -j1
+  829  clear
+  830  ninja -j1
+  831  clear
+  832  ninja -j1
+  833  clear
+  834  ninja -j1
+  835  clear
+  836  ninja -j1
+  837  clear
+  838  ninja -j1
+  839  clear
+  840  ninja -j1
+  841  clear
+  842  ninja -j1
+  843  clear
+  844  ninja -j1
+  845  ninja -j1 2>&1 | less
+  846  clear
+  847  ninja -j1 2>&1 | less
+  848  clear
+  849  ninja -j1 2>&1 | less
+  850  git diff --stat -U200 8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread > ../meep-target-spread.diff
+  851  cd ../llvm-src/
+  852  git diff --stat -U200 8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64..meep-target-spread > ../meep-target-spread.diff
+  853  cd ../llvm-build/
+  854  clear
+  855  ninja -j1
+  856  clear
+  857  ninja -j1
+  858  clear
+  859  ninja -j1
+  860  clear
+  861  ninja -j1
+  862  clear
+  863  ninja -j1
+  864  clear
+  865  ninja -j1
+  866  clear
+  867  ninja -j1
+  868  clear
+  869  ninja -j1
+  870  clear
+  871  ninja -j1
+  872  clear
+  873  ninja -j1
+  874  clear
+  875  ninja -j1
+  876  clear
+  877  ninja -j1
+  878  clear
+  879  ninja -j1
+  880  clear
+  881  ninja -j1
+  882  clear
+  883  ninja -j1
+  884  clear
+  885  ninja -j1
+  886  clear
+  887  ninja -j1
+  888  clear
+  889  ninja -j1
+  890  clear
+  891  ninja -j1
+  892  clear
+  893  ninja -j1
+  894  clear
+  895  ninja -j1
+  896  clear
+  897  ninja -j1
+  898  clear
+  899  ninja -j1
+  900  clear
+  901  ninja -j1
+  902  clear
+  903  ninja -j1
+  904  clear
+  905  ninja -j1
+  906  clear
+  907  ninja -j1
+  908  clear
+  909  ninja -j1
+  910  clear
+  911  ninja -j1
+  912  clear
+  913  ninja -j1
+  914  clear
+  915  ninja -j1
+  916  clear
+  917  ninja -j1
+  918  clear
+  919  ninja -j1
+  920  clear
+  921  ninja -j1
+  922  clear
+  923  ninja -j1
+  924  git grep static void emitNonContiguousDescriptor(~
+  925  git grep static void emitNonContiguousDescriptor(
+  926  git grep "static void emitNonContiguousDescriptor("
+  927  cd ../llvm-src/
+  928  git grep "static void emitNonContiguousDescriptor("
+  929  git grep emitNonContiguousDescriptor`
+  930  ￼
+  931  ￼
+  932  git grep emitNonContiguousDescriptor
+  933  git grep static void emitNonContiguousDescriptor
+  934  cd ../llvm-build/
+  935  clear
+  936  ninja -j1
+  937  clear
+  938  ninja -j1
+  939  clear
+  940  ninja -j1
+  941  clear
+  942  ninja -j1
+  943  clear
+  944  ninja -j1
+  945  clear
+  946  ninja -j1
+  947  clear
+  948  ninja -j1
+  949  clear
+  950  ninja -j1
+  951  clear
+  952  ninja -j1
+  953  clear
+  954  ninja -j1
+  955  clear
+  956  ninja -j1
+  957  clear
+  958  ninja -j1
+  959  clear
+  960  ninja -j1
+  961  clear
+  962  ninja -j1
+  963  clear
+  964  ninja -j1
+  965  clear
+  966  ninja -j1
+  967  clear
+  968  ninja -j1
+  969  clear
+  970  ninja -j1
+  971  clear
+  972  ninja -j1
+  973  clear
+  974  ninja -j1
+  975  clear
+  976  ninja -j1
+  977  clear
+  978  ninja -j1
+  979  clear
+  980  ninja -j1
+  981  clear
+  982  ninja -j1
+  983  clear
+  984  ninja -j1
+  985  clear
+  986  ninja -j1
+  987  clear
+  988  ninja -j1
+  989  clear
+  990  ninja -j1
+  991  clear
+  992  ninja -j1
+  993  clear
+  994  ninja -j1
+  995  clear
+  996  ninja -j1
+  997  clear
+  998  ninja -j1
+  999  clear
+ 1000  ninja -j1
+ 1001  clear
+ 1002  ninja -j1
+ 1003  clear
+ 1004  ninja -j1
+ 1005  clear
+ 1006  ninja -j1
+ 1007  clear
+ 1008  ninja -j1
+ 1009  clear
+ 1010  ninja -j1
+ 1011  clear
+ 1012  ninja -j1
+ 1013  vim /home/mramon/LLVM/llvm-src/clang/lib/CodeGen/CGOpenMPRuntime.cpp
+ 1014  clear
+ 1015  ninja -j1
+ 1016  clear
+ 1017  ninja -j1
+ 1018  clear
+ 1019  ninja -j1
+ 1020  clear
+ 1021  ninja -j1
+ 1022  clear
+ 1023  ninja -j1
+ 1024  clear
+ 1025  ninja -j1
+ 1026  clear
+ 1027  ninja -j1
+ 1028  clear
+ 1029  ninja -j1
+ 1030  clear
+ 1031  ninja -j1
+ 1032  clear
+ 1033  ninja -j1
+ 1034  clear
+ 1035  ninja -j1
+ 1036  clear
+ 1037  ninja -j1
+ 1038  clear
+ 1039  ninja -j1
+ 1040  clear
+ 1041  ninja -j1
+ 1042  clear
+ 1043  ninja -j1
+ 1044  clear
+ 1045  ninja -j1
+ 1046  clear
+ 1047  ninja -j1
+ 1048  clear
+ 1049  ninja -j1
+ 1050  clear
+ 1051  ninja -j1
+ 1052  clear
+ 1053  ninja -j1
+ 1054  clear
+ 1055  ninja -j1
+ 1056  clear
+ 1057  ninja -j1
+ 1058  clear
+ 1059  ninja -j1
+ 1060  clear
+ 1061  ninja -j1
+ 1062  clear
+ 1063  ninja -j1
+ 1064  clear
+ 1065  ninja -j1
+ 1066  clear
+ 1067  ninja -j1
+ 1068  clear
+ 1069  ninja -j1
+ 1070  clear
+ 1071  ninja -j1
+ 1072  clear
+ 1073  ninja -j1
+ 1074  clear
+ 1075  ninja -j1
+ 1076  clear
+ 1077  ninja -j1
+ 1078  clear
+ 1079  ninja -j1
+ 1080  clear
+ 1081  ninja -j1
+ 1082  clear
+ 1083  ninja -j1
+ 1084  clear
+ 1085  ninja -j1
+ 1086  clear
+ 1087  ninja -j1
+ 1088  clear
+ 1089  ninja -j1
+ 1090  clear
+ 1091  ninja -j1
+ 1092  clear
+ 1093  ninja -j1
+ 1094  clear
+ 1095  ninja -j1
+ 1096  clear
+ 1097  ninja -j1
+ 1098  clear
+ 1099  ninja -j1
+ 1100  clear
+ 1101  ninja -j1
+ 1102  clear
+ 1103  ninja -j1
+ 1104  clear
+ 1105  ninja -j1
+ 1106  clear
+ 1107  ninja -j1
+ 1108  clear
+ 1109  ninja -j1
+ 1110  clear
+ 1111  ninja -j1
+ 1112  clear
+ 1113  ninja -j1
+ 1114  clear
+ 1115  ninja -j1
+ 1116  clear
+ 1117  ninja -j1
+ 1118  clear
+ 1119  ninja -j1
+ 1120  clear
+ 1121  ninja -j1
+ 1122  clear
+ 1123  ninja -j1
+ 1124  clear
+ 1125  ninja -j1
+ 1126  clear
+ 1127  ninja -j1
+ 1128  clear
+ 1129  ninja -j1
+ 1130  clear
+ 1131  ninja -j1
+ 1132  clear
+ 1133  ninja -j1
+ 1134  clear
+ 1135  ninja -j1
+ 1136  clear
+ 1137  ninja -j1
+ 1138  clear
+ 1139  ninja -j1
+ 1140  clear
+ 1141  ninja -j1
+ 1142  clear
+ 1143  ninja -j1
+ 1144  clear
+ 1145  ninja -j1
+ 1146  clear
+ 1147  ninja -j1
+ 1148  clear
+ 1149  ninja -j1
+ 1150  clear
+ 1151  ninja -j1
+ 1152  clear
+ 1153  ninja -j1
+ 1154  clear
+ 1155  ninja -j1
+ 1156  clear
+ 1157  ninja -j1
+ 1158  clear
+ 1159  ninja -j1
+ 1160  clear
+ 1161  ninja -j1
+ 1162  clear
+ 1163  ninja -j1
+ 1164  clear
+ 1165  ninja -j1
+ 1166  clear
+ 1167  ninja -j1
+ 1168  clear
+ 1169  ninja -j1
+ 1170  clear
+ 1171  ninja -j1
+ 1172  clear
+ 1173  ninja -j1
+ 1174  clear
+ 1175  ninja -j1
+ 1176  clear
+ 1177  ninja -j1
+ 1178  clear
+ 1179  ninja -j1
+ 1180  clear
+ 1181  ninja -j1
+ 1182  clear
+ 1183  ninja -j1
+ 1184  clear
+ 1185  ninja -j1
+ 1186  clear
+ 1187  ninja -j1
+ 1188  clear
+ 1189  ninja -j1
+ 1190  clear
+ 1191  ninja -j1
+ 1192  clear
+ 1193  ninja -j1
+ 1194  clear
+ 1195  ninja -j1
+ 1196  clear
+ 1197  ninja -j1
+ 1198  clear
+ 1199  ninja -j1
+ 1200  clear
+ 1201  ninja -j1
+ 1202  ninja -
+ 1203  ninja 
+ 1204  ninja -k0
+ 1205  clear
+ 1206  ninja -k0
+ 1207  clear
+ 1208  ninja -j1
+ 1209  clear
+ 1210  ninja -j1
+ 1211  clear
+ 1212  ninja -j1
+ 1213  clear
+ 1214  ninja -j1
+ 1215  clear
+ 1216  ninja -k0
+ 1217  clear
+ 1218  ninja -j1
+ 1219  clear
+ 1220  ninja -k0
+ 1221  clear
+ 1222  ninja -j1
+ 1223  clear
+ 1224  ninja -j1
+ 1225  clear
+ 1226  ninja -j1
+ 1227  clear
+ 1228  ninja -j1
+ 1229  clear
+ 1230  ninja -j1
+ 1231  clear
+ 1232  ninja -j1
+ 1233  clear
+ 1234  ninja -k0
+ 1235  clear
+ 1236  ninja -j1
+ 1237  clear
+ 1238  ninja -j1
+ 1239  clear
+ 1240  ninja -k0
+ 1241  clear
+ 1242  ninja -j1
+ 1243  clear
+ 1244  ninja -j1
+ 1245  clear
+ 1246  ninja -j1
+ 1247  clear
+ 1248  ninja -j1
+ 1249  ninja -k0
+ 1250  clear
+ 1251  ninja -k0
+ 1252  clear
+ 1253  ninja -k0
+ 1254  clear
+ 1255  ninja -k0
+ 1256  clear
+ 1257  ninja -k0
+ 1258  clear
+ 1259  ninja -k0
+ 1260  clear
+ 1261  ninja -k0
+ 1262  clear
+ 1263  ninja -k0
+ 1264  clear
+ 1265  ninja -k0
+ 1266  clear
+ 1267  ninja -k0
+ 1268  clear
+ 1269  ninja -k0
+ 1270  clear
+ 1271  ninja -k0
+ 1272  clear
+ 1273  ninja -k0
+ 1274  clear
+ 1275  ninja -k0
+ 1276  clear
+ 1277  ninja -k0
+ 1278  clear
+ 1279  ninja -k0
+ 1280  clear
+ 1281  ninja -k0
+ 1282  clear
+ 1283  ninja -k0
+ 1284  clear
+ 1285  ninja -k0
+ 1286  clear
+ 1287  ninja -j1
+ 1288  clear
+ 1289  ninja -j1
+ 1290  clear
+ 1291  ninja -k0
+ 1292  git status
+ 1293  git checkout EPI-target-spread 
+ 1294  git push -u origin EPI-target-spread
+ 1295  git push
+ 1296  clear
+ 1297  git status
+ 1298  git add -u
+ 1299  git commit -m Stray comment removed
+ 1300  git commit -m "Stray comment removed"
+ 1301  git status
+ 1302  git add -u
+ 1303  git commit -m "Removed commented OMPC_SpreadSchedule"
+ 1304  git status
+ 1305  git add -u
+ 1306  git commit -m "Succesfully Compiling without warnings"
+ 1307  git status
+ 1308  clear
+ 1309  git status
+ 1310  git add -u
+ 1311  git commit -m "flangClass empty string"
+ 1312  clear
+ 1313  git grep "ActOnOpenMPVarListClause"
+ 1314  git grep -u 10 "ActOnOpenMPVarListClause"
+ 1315  git grep -u10 "ActOnOpenMPVarListClause"
+ 1316  clear
+ 1317  git grep "ActOnOpenMPVarListClause"
+ 1318  git grep -C3 "ActOnOpenMPVarListClause"
+ 1319  git grep -C4 "ActOnOpenMPVarListClause"
+ 1320  clear
+ 1321  git grep -C5 "ActOnOpenMPVarListClause"
+ 1322  clear
+ 1323  git grep -C10 "ActOnOpenMPVarListClause"
+ 1324  git status
+ 1325  git add -u
+ 1326  git commit -m "Extra Arguments OpenMPVarListDataTy for ActonOpenMPVarListClause"
+ 1327  git status
+ 1328  git commit -m "Accomplished: Consider passing this information wrapped up in a class: possible option."
+ 1329  git status
+ 1330  git add -u
+ 1331  git status
+ 1332  git commit -m "Accomplished: Consider passing this information wrapped up in a class: possible option."
+ 1333  cd ../llvm-build/
+ 1334  clear
+ 1335  ninja -j1
+ 1336  clear
+ 1337  ninja -j1
+ 1338  ninja 
+ 1339  ninja -k0
+ 1340  clear
+ 1341  ninja -k0
+ 1342  clear
+ 1343  ninja -k0
+ 1344  clear
+ 1345  ninja -k0
+ 1346  clear
+ 1347  ninja -k0
+ 1348  clear
+ 1349  ninja -k0
+ 1350  clear
+ 1351  ninja -k0
+ 1352  clear
+ 1353  ninja -k0
+ 1354  clear
+ 1355  ninja -k0
+ 1356  clear
+ 1357  ninja -k0
+ 1358  ninja 
+ 1359  clear
+ 1360  ninja -k0
+ 1361  clear
+ 1362  ninja -j1
+ 1363  clear
+ 1364  ninja -k0
+ 1365  ninja -j1
+ 1366  ninja -k0
+ 1367  clear
+ 1368  ninja -k0
+ 1369  clear
+ 1370  ninja -j1
+ 1371  ninja -k0
+ 1372  clear
+ 1373  ninja -k0
+ 1374  clear
+ 1375  ninja -k0
+ 1376  clear
+ 1377  ninja -k0
+ 1378  clear
+ 1379  ninja -k0
+ 1380  clear
+ 1381  ninja -k0
+ 1382  clear
+ 1383  ninja -k0
+ 1384  clear
+ 1385  ninja -k0
+ 1386  clear
+ 1387  ninja -k0
+ 1388  clear
+ 1389  ninja -k0
+ 1390  clear
+ 1391  ninja -k0
+ 1392  clear
+ 1393  ninja -k0
+ 1394  clear
+ 1395  ninja -k0
+ 1396  clear
+ 1397  ninja -k0
+ 1398  clear
+ 1399  ninja -k0
+ 1400  clear
+ 1401  ninja -k0
+ 1402  clear
+ 1403  ninja -k0
+ 1404  clear
+ 1405  ninja -k0
+ 1406  clear
+ 1407  ninja -k0
+ 1408  clear
+ 1409  ninja -k0
+ 1410  clear
+ 1411  ninja -k0
+ 1412  clear
+ 1413  ninja -k0
+ 1414  clear
+ 1415  ninja -k0
+ 1416  clear
+ 1417  ninja -k0
+ 1418  clear
+ 1419  ninja -k0
+ 1420  clear
+ 1421  ninja -k0
+ 1422  clear
+ 1423  ninja -k0
+ 1424  clear
+ 1425  ninja -k0
+ 1426  clear
+ 1427  ninja -k0
+ 1428  clear
+ 1429  ninja -k0
+ 1430  clear
+ 1431  ninja -k0
+ 1432  clear
+ 1433  ninja -k0
+ 1434  clear
+ 1435  ninja -k0
+ 1436  clear
+ 1437  ninja -j1
+ 1438  clear
+ 1439  ninja -j1
+ 1440  clear
+ 1441  ninja -j1
+ 1442  clear
+ 1443  ninja -j1
+ 1444  clear
+ 1445  ninja -j1
+ 1446  clear
+ 1447  ninja -k0
+ 1448  clear
+ 1449  ninja -k0
+ 1450  clear
+ 1451  ninja -k0
+ 1452  clear
+ 1453  git status
+ 1454  git add -u
+ 1455  git status
+ 1456  git commit -m WIP
+ 1457  git config --global --edit
+ 1458  git commit --amend --reset-author
+ 1459  git status
+ 1460  gcc -E -x c /dev/null -o -
+ 1461  gcc -E -x c /dev/null -o - -dD
+ 1462  gcc -E -x c /dev/null -o /dev/stdout -dD
+ 1463  ls -l /dev/stdout
+ 1464  ls -l /proc/self
+ 1465  git status
+ 1466  git commit -a
+ 1467  git status
+ 1468  git add -u
+ 1469  git status
+ 1470  git commit -m Succesfully_Compiling
+ 1471  gdb --args  /home/mramon/LLVM/llvm-build/bin/clang -cc1 -internal-isystem /home/mramon/LLVM/llvm-build/lib/clang/18/include -nostdsysteminc -verify -fopenmp /home/mramon/LLVM/llvm-src/clang/test/OpenMP/teams_distribute_simd_dist_schedule_messages.cpp -Wuninitialized
+ 1472  gdb --args  /home/mramon/LLVM/llvm-build/bin/clang -cc1 -internal-isystem /home/mramon/LLVM/llvm-build/lib/clang/18/include -nostdsysteminc -verify -fopenmp /home/mramon/LLVM/llvm-src/clang/test/OpenMP/teams_distribute_simd_dist_schedule_messages.cpp -Wuninitialized0;
+ 1473  gdb --args  /home/mramon/LLVM/llvm-build/bin/clang -cc1 -internal-isystem /home/mramon/LLVM/llvm-build/lib/clang/18/include -nostdsysteminc -verify -fopenmp /home/mramon/LLVM/llvm-src/clang/test/OpenMP/teams_distribute_simd_dist_schedule_messages.cpp -Wuninitialized
+ 1474  gdb --args /home/mramon/LLVM/llvm-src/clang/test/OpenMP/teams_distribute_simd_dist_schedule_messages.cpp -Wuninitialized
+ 1475  gdb --args /home/mramon/LLVM/llvm-build/bin/clang -cc1 -internal-isystem /home/mramon/LLVM/llvm-build/lib/clang/18/include -nostdsysteminc -verify -fopenmp /home/mramon/LLVM/llvm-src/clang/test/OpenMP/teams_distribute_simd_dist_schedule_messages.cpp -Wuninitialized
+ 1476  git status
+ 1477  git log
+ 1478  git branch
+ 1479  git checkout meep-target-spread
+ 1480  git log
+ 1481  git log 8c348ff9eb224d2eab7b4cadb291f4dedbb0ba64
+ 1482  git branch --show-current
+ 1483  git branch
+ 1484  git checkout EPI-target-spread 
+ 1485  git status
+ 1486  gdb --args /home/mramon/LLVM/llvm-src/clang/test/OpenMP/distribute_codegen.cpp:130:17: error: CHECK1-NEXT: expected string not found in input
+ 1487  clear
+ 1488  gdb --args /home/mramon/LLVM/llvm-build/bin/clang -cc1 -internal-isystem /home/mramon/LLVM/llvm-build/lib/clang/18/include -nostdsysteminc -verify -fopenmp -fopenmp-version=45 -x c++ -triple powerpc64le-unknown-unknown -fopenmp-targets=powerpc64le-ibm-linux-gnu -emit-llvm /home/mramon/LLVM/llvm-src/clang/test/OpenMP/distribute_codegen.cpp -o - | /home/mramon/LLVM/llvm-build/bin/FileCheck --allow-unused-prefixes /home/mramon/LLVM/llvm-src/clang/test/OpenMP/distribute_codegen.cpp --check-prefix=CHECK1
+ 1489  gdb --args /home/mramon/LLVM/llvm-build/bin/clang -cc1 -internal-isystem /home/mramon/LLVM/llvm-build/lib/clang/18/include -nostdsysteminc -verify -Wno-vla -fopenmp -fopenmp-targets=powerpc64le-ibm-linux-gnu -x c++ -triple powerpc64le-unknown-unknown -emit-llvm /home/mramon/LLVM/llvm-src/clang/test/OpenMP/target_exit_data_depend_codegen.cpp -o - | /home/mramon/LLVM/llvm-build/bin/FileCheck --allow-unused-prefixes /home/mramon/LLVM/llvm-src/clang/test/OpenMP/target_exit_data_depend_codegen.cpp --check-prefix CK1 --check-prefix CK1-64
+ 1490  /home/mramon/LLVM/llvm-build/bin/FileCheck --allow-unused-prefixes /home/mramon/LLVM/llvm-src/clang/test/OpenMP/target_exit_data_depend_codegen.cpp --check-prefix CK1 --check-prefix CK1-64
+ 1491  /home/mramon/LLVM/llvm-build/bin/FileCheck --allow-unused-prefixes /home/mramon/LLVM/llvm-src/clang/test/OpenMP/target_exit_data_depend_codegen.cpp 
+ 1492  /home/mramon/LLVM/llvm-build/bin/FileCheck --allow-unused-prefixes /home/mramon/LLVM/llvm-src/clang/test/OpenMP/target_exit_data_depend_codegen.cpp --check-prefix CK1 --check-prefix CK1-64
+ 1493  git status
+ 1494  git add -u
+ 1495  git commit -m "Recent changes undone"
+ 1496  git status
+ 1497  git add -u
+ 1498  git commit -m "Erased VarDecl *omp_spread_start = nullptr and VarDecl *omp_spread_size = nullptr"
+ 1499  git status
+ 1500  git add -u
+ 1501  git commit -m "Erased Extra Variables in ActOnOpenMPMapClause"
+ 1502  git status
+ 1503  git add -u
+ 1504  git commit -m "Erased Extra Variables in ActOnOpenMPToClause and ActOnOpenMPFromClause"
+ 1505  git status
+ 1506  git push
+ 1507  git status
+ 1508  git add -u
+ 1509  git commit -m "Removing false and std::nullopt unnecessary input parameters of Res = ActOnOpenMPMapClause()"
+ 1510  git reset --hard HEAD~1
+ 1511  git status
+ 1512  git add -u
+ 1513  git commit -m "Removing false and std::nullopt unnecessary input parameters of Res = ActOnOpenMPMapClause()"
+ 1514  git log -oneline
+ 1515  git log --oneline
+ 1516  git diff 21ac340efe81
+ 1517  clear
+ 1518  cd clang/test/OpenMP/
+ 1519  ls
+ 1520  ls | grep target
+ 1521  history | less
