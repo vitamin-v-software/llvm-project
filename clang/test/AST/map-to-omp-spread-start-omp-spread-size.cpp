@@ -1,0 +1,26 @@
+// RUN: %clang_cc1 -triple x86_64-unknown-unknown -fopenmp -ast-dump %s \
+// RUN: | FileCheck %s   
+int A[10];
+void foo() {
+  #pragma omp target spread devices(1, 2, 3) \
+  map(to: A[omp_spread_start:omp_spread_size])
+   for (int i = 0 ; i < 10; i++) { }
+}
+
+// CHECK:`-FunctionDecl {{.*}} <line:4:1, line:8:1> line:4:6 foo 'void ()'
+// CHECK-NEXT:  `-CompoundStmt {{.*}} <col:12, line:8:1>
+// CHECK-NEXT:    `-OMPTargetSpreadDirective {{.*}} <line:5:3, line:6:47>
+// CHECK-NEXT:      |-OMPDevicesClause {{.*}} <line:5:29, col:44>
+// CHECK-NEXT:      | |-IntegerLiteral {{.*}} <col:37> 'int' 1
+// CHECK-NEXT:      | |-IntegerLiteral {{.*}} <col:40> 'int' 2
+// CHECK-NEXT:      | `-IntegerLiteral {{.*}} <col:43> 'int' 3
+// CHECK-NEXT:      |-OMPMapClause {{.*}} <line:6:3, col:46>
+// CHECK-NEXT:      | `-ArraySectionExpr {{.*}} <col:11, col:45> '<array section type>' lvalue
+// CHECK-NEXT:      |   |-ImplicitCastExpr {{.*}} <col:11> 'int *' <ArrayToPointerDecay>
+// CHECK-NEXT:      |   | `-DeclRefExpr {{.*}} <col:11> 'int[10]' lvalue Var {{.*}} 'A' 'int[10]'
+// CHECK-NEXT:      |   |-ImplicitCastExpr {{.*}} <col:13> 'int' <LValueToRValue>
+// CHECK-NEXT:      |   | `-DeclRefExpr {{.*}} <col:13> 'int' lvalue Var {{.*}} 'omp_spread_start' 'int'
+// CHECK-NEXT:      |   |-ImplicitCastExpr {{.*}} <col:30> 'int' <LValueToRValue>
+// CHECK-NEXT:      |   | `-DeclRefExpr {{.*}} <col:30> 'int' lvalue Var {{.*}} 'omp_spread_size' 'int'
+// CHECK-NEXT:      |   `-<<<NULL>>>
+
